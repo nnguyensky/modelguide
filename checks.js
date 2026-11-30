@@ -1,12 +1,12 @@
 // Written by the weekly data check (tools/weekly-check.mjs). Do not edit by hand.
 window.MG_CHECKS = {
- "date": "2026-11-24",
+ "date": "2026-11-30",
  "prices": {
-  "models": 39,
+  "models": 38,
   "diffs": 0
  },
  "applied": 0,
- "findings": 0,
+ "findings": 31,
  "sources": {
   "LiteLLM": "ok",
   "models.dev": "ok",
