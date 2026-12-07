@@ -569,13 +569,13 @@ MG.models = {
  "gptSol": {
   "n": "GPT-5.6 Sol",
   "p": "OpenAI",
-  "i": 4,
-  "o": 20,
+  "i": 5,
+  "o": 30,
   "aa": null,
   "b": "Legacy. Still $4/$20 (promo extended). Use GPT-6.2 Sol",
   "t": "Legacy",
   "fr": 0,
-  "v": "2026-11-24",
+  "v": "2026-12-07",
   "sn": "legacy · $4/$20",
   "legacy": true,
   "ctx": "1M",
@@ -2696,6 +2696,7 @@ MG.dsw = [{"id": "gpt-6-astra", "n": "GPT-6 Astra", "p": "OpenAI", "e": "xhigh",
 
 // Price & launch timeline, newest first. n:1 = new since the last refresh.
 MG.timeline = [
+    {d:'Dec 7, 2026', iso:'2026-12-07', added:'2026-12-07', p:'OpenAI', c:'gray', t:'GPT-5.6 Sol price change', b:'<strong>$4/$20 → $5/$30</strong> per 1M tokens (in/out). Detected in LiteLLM and models.dev — confirm on the vendor page before merging.', n:1},
     {d:'Nov 2026', iso:'2026-11-24', added:'2026-11-24', p:'Anthropic', c:'violet', t:'🟣 Fable 5.2', b:'<strong>$8/$40</strong> — cheaper than Fable 5.1 ($10/$50) and now <strong>#1 on AA (65)</strong>. $26.54 a task at max. Fable 5.1 becomes legacy.', n:1},
     {d:'Nov 2026', iso:'2026-11-23', added:'2026-11-24', p:'OpenAI', c:'emerald', t:'🟢 GPT-6.2 Astra · GPT-6.2 Sol', b:'<strong>Astra $8/$40</strong> (AA 62, $4.00/task; was $10/$50) · <strong>Sol $2/$10</strong> (AA 57, $1.01/task). GPT-6 Astra and GPT-6.1 Sol become legacy.', n:1},
     {d:'Nov 2026', iso:'2026-11-22', added:'2026-11-24', p:'Google', c:'blue', t:'🔵 Gemini 4 Neon · Gemini 4 Hydrogen', b:'<strong>Neon $3/$15</strong> (AA 62, $6.44/task) · <strong>Hydrogen $1.50/$7.50</strong> (AA 54, $3.16/task). Neon beats Carbon on score and price.', n:1},
@@ -2749,7 +2750,7 @@ MG.history = {
  gpt61sol: [['~2026-09-01', 2, 10, 'Launch']],
  gpt6luna: [['~2026-09-01', 0.1, 0.5, 'Launch']],
  gpt61terra: [['~2026-10-01', 1, 5, 'Launch']],
- gptSol: [['2026-07-09', 5, 30, 'GA'], ['2026-08-21', 4, 20, 'Promo price (extended past Nov 21)']],
+ gptSol: [['2026-07-09', 5, 30, 'GA'], ['2026-08-21', 4, 20, 'Promo price (extended past Nov 21)'], ['2026-12-07', 5, 30, 'Price change (auto-detected)']],
  gptTerra: [['2026-07-09', 2.5, 15, 'GA'], ['2026-07-30', 2, 12, 'Price cut']],
  gptLuna: [['2026-07-09', 1, 6, 'GA'], ['2026-07-30', 0.2, 1.2, 'Price cut −80%']],
  gemini4carbon: [['~2026-10-01', 4, 20, 'Launch'], ['2026-11-24', 2, 10, 'Promo price on Google Cloud'], ['2026-12-01', 4, 20, 'Promo ends']],
